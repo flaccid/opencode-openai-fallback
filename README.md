@@ -1,8 +1,13 @@
 # opencode-openai-fallback
 
+[![CI status on main](https://github.com/flaccid/opencode-openai-fallback/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flaccid/opencode-openai-fallback/actions/workflows/ci.yml)
+[![Tested with OpenCode 2.5.1](https://img.shields.io/badge/tested_with-OpenCode_2.5.1-4f46e5)](https://opencode.ai/docs/build/plugins/server/)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
+![Status: experimental](https://img.shields.io/badge/status-experimental-orange)
+
 An OpenCode v2 server plugin that switches from a saved ChatGPT login to a saved OpenAI API key when the subscription reaches its usage limit. It asks OpenCode to retry the same turn, then switches back at the reported reset time.
 
-**Experimental · Apache-2.0 · tested with OpenCode 2.5.1.** A local HTTP smoke test verifies credential switching and retry with two mock keys. Live ChatGPT OAuth → API routing, WebSocket errors, and promotional credit eligibility have not been verified.
+A local HTTP smoke test verifies credential switching and retry with two mock keys. Live ChatGPT OAuth → API routing, WebSocket errors, and promotional credit eligibility have not been verified.
 
 ## Before enabling
 
